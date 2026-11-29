@@ -101,7 +101,7 @@ export default function BestClinics() {
   return (
     <section
       key={locale}
-      className="relative overflow-hidden rounded-[30px] border border-[#d8e3ff] bg-[#f4f7ff] px-4 py-10 sm:px-8 lg:px-10"
+      className="relative overflow-hidden rounded-[30px] border border-[#d8e3ff] bg-[#f7f9ff] px-4 py-10 sm:px-8 lg:px-10"
     >
       {/* HEADER & CONTROLS */}
       <div className="relative z-10 mb-8 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
